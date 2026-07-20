@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<link rel="icon" href="/favicon.ico" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+	<!-- <title>广东省厅粤省事</title> -->
+	<script>
+		window.headline = "广东省厅粤省事";
+		window.localname = "bdczhyy/frameKTX";
+		localStorage.setItem('version', 'v26-01-14.10:43')
+	</script>
+</head>
+
+<body>
+	<div id="app"></div>
+	<!-- 粤省事sdk -->
+	<script src="public/js/jweixin-1.6.0.js"></script>
+	<!-- 粤省事埋点 -->
+	<script src='https://yss.gdzwfw.gov.cn/staticunpkg/browserReport.0.0.3.js'></script>
+	<script src="https://yss.gdzwfw.gov.cn/staticunpkg/sdk.2.2.1.js"></script>
+	<script src="https://yss.gdzwfw.gov.cn/staticunpkg/dg-jsbapi-v2.13.6.js"></script>
+
+	<script>
+		window.YSS_JSSDK.init({
+			env: "prod",
+			ywc: {},
+		}) // env 可选值： dev / stage / prod
+			.then((res) => {
+				console.log("YSS_JSSDK 初始化完成"); // 此时可以安全调用SDK能力
+				// console.log(window.YSS_JSSDK)
+			});
+	</script>
+
+	<script async type="module" src="/src/main.ts"></script>
+
+	<!-- <script src="node_modules/eruda/eruda.js"></script>
+  <script>eruda.init();</script> -->
+	<script>
+		window.erudaIsUse = false
+	</script>
+
+</body>
+
+</html>
